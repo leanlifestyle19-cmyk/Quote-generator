@@ -144,6 +144,24 @@
 
   .doc-foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-soft)}
 
+  /* ---------- Phone: make it fit the screen ---------- */
+  @media (max-width:560px){
+    .topbar{padding:12px 16px;flex-wrap:wrap;gap:10px}
+    .brand span{display:none}              /* drop the subtitle, keep button room */
+    .topbar button{padding:9px 14px;font-size:13px}
+    .panel{padding:16px}
+    .stage{padding:12px}
+    .document{padding:22px 18px;border-radius:12px}
+    .doc-head{flex-direction:column;gap:14px}
+    .doc-tag{text-align:left}
+    .doc-biz b{font-size:18px}
+    .item{grid-template-columns:1fr 46px 70px 26px;gap:6px}
+    .totals{width:100%}                    /* totals span full width, no overflow */
+    tbody td.desc{word-break:break-word}
+  }
+  /* never allow a sideways scrollbar */
+  html,body{overflow-x:hidden}
+
   /* ---------- Print: only the document ---------- */
   @media print{
     @page{margin:14mm}
